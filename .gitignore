@@ -1,0 +1,8 @@
+# object files
+*.o
+
+# temp files
+*.swp
+
+# system files
+.DS_Store
