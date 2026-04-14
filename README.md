@@ -15,14 +15,20 @@ This project compares a simple "Hello World" program written in:
 ## How to Build
 
 ### C version
+```
 gcc src/hello.c -o build/hello_c
+```
 
 ### C syscall version
+```
 gcc src/hello_syscall.c -o build/hello_syscall
+```
 
 ### Assembly version
+```
 nasm -f elf64 src/hello.asm -o build/hello.o
 ld build/hello.o -o build/hello_asm
+```
 
 ## Goal
 
